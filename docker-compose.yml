@@ -1,0 +1,5 @@
+services:
+  model-arena:
+    build: .
+    ports:
+      - "8007:8007"
