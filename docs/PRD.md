@@ -1,0 +1,2 @@
+# Product Requirements Document (PRD) — ModelArena
+Comprehensive LLM evaluation and benchmarking platform featuring multi-model comparison, custom datasets, structured JSON schema validation, hallucination/grounding scoring, retrieval Recall@K & MRR, tool-calling accuracy, configurable LLM-as-judge, human pairwise Elo leaderboard, regression testing, and exportable reports. Clearly distinguishes measured offline/live execution results from illustrative example suites.
